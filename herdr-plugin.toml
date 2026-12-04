@@ -1,0 +1,36 @@
+id = "herdr-crews"
+name = "herdr-crews"
+version = "0.1.0"
+min_herdr_version = "0.9.5"
+description = "Keeps a crew of spaces together in the native sidebar: every space whose label starts with the same name goes under the first one, drawn as a tree."
+platforms = ["macos", "linux"]
+
+[[startup]]
+command = ["bash", "crews.sh", "sync"]
+
+[[events]]
+on = "workspace.created"
+command = ["bash", "crews.sh", "sync"]
+
+[[events]]
+on = "workspace.renamed"
+command = ["bash", "crews.sh", "sync"]
+
+[[events]]
+on = "workspace.closed"
+command = ["bash", "crews.sh", "sync"]
+
+[[events]]
+on = "worktree.opened"
+command = ["bash", "crews.sh", "sync"]
+
+[[actions]]
+id = "sync"
+title = "Regroup crews"
+command = ["bash", "crews.sh", "sync"]
+
+[[actions]]
+id = "toggle-lead"
+title = "Toggle crew lead"
+contexts = ["workspace", "pane"]
+command = ["bash", "crews.sh", "toggle"]
