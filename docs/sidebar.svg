@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="300" viewBox="0 0 820 300" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">
+  <style>
+    .panel { fill: #1e1f24; stroke: #3a3c44; }
+    .title { fill: #9aa0ab; font-size: 12px; letter-spacing: 1px; }
+    .repo { fill: #7d8590; }
+    .text { fill: #d7dae0; }
+    .crew { fill: #8ab4ff; }
+    .lead { fill: #8ab4ff; font-weight: bold; }
+    .dim { fill: #5c626d; }
+    .note { fill: #e5a84b; font-size: 12px; }
+  </style>
+  <rect x="10" y="10" width="390" height="280" rx="10" class="panel"/>
+  <text x="30" y="40" class="title">WITHOUT HERDR-CREWS</text>
+  <text x="30" y="80" class="repo">▾ web</text>
+  <text x="50" y="104" class="crew">New landing · PROJ-12 · hero section</text>
+  <text x="30" y="136" class="repo">▾ api</text>
+  <text x="50" y="160" class="crew">New landing · PROJ-13 · signup endpoint</text>
+  <text x="30" y="192" class="text">PROJ-9 · fix login</text>
+  <text x="30" y="216" class="crew">New landing</text>
+  <text x="30" y="262" class="note">one crew, three places</text>
+  <rect x="420" y="10" width="390" height="280" rx="10" class="panel"/>
+  <text x="440" y="40" class="title">WITH HERDR-CREWS</text>
+  <text x="440" y="80" class="lead">New landing</text>
+  <text x="440" y="104" class="dim">├ </text><text x="462" y="104" class="crew">web · PROJ-12 · hero section</text>
+  <text x="440" y="128" class="dim">└ </text><text x="462" y="128" class="crew">api · PROJ-13 · signup endpoint</text>
+  <text x="440" y="160" class="text">PROJ-9 · fix login</text>
+  <text x="440" y="262" class="note">the lead and its members, together</text>
+</svg>
